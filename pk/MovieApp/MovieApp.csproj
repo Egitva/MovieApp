@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <RootNamespace>MovieApp2</RootNamespace>
+    <AssemblyName>MovieApp2</AssemblyName>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <!-- Сохраните ваш исходный ProjectGuid для совместимости с решением -->
+    <ProjectGuid>{FA7D97A1-8D13-4737-AC95-D511D06A4F10}</ProjectGuid>
+  </PropertyGroup>
+
+</Project>
+
