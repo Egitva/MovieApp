@@ -12,5 +12,10 @@
     <ProjectGuid>{FA7D97A1-8D13-4737-AC95-D511D06A4F10}</ProjectGuid>
   </PropertyGroup>
 
+  <ItemGroup>
+    <PackageReference Include="QRCoder" Version="1.10.0" />
+    <PackageReference Include="QRCoder.Xaml" Version="1.10.0" />
+  </ItemGroup>
+
 </Project>
 

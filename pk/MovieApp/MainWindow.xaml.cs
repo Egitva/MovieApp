@@ -1,9 +1,14 @@
-﻿using System;
+﻿using MovieApp;
+using QRCoder;
+using QRCoder.Xaml;
+using System;
 using System.Collections.Generic;
+using System.IO;
 using System.Linq;
 using System.Linq.Expressions;
 using System.Reflection.Emit;
 using System.Text;
+using System.Text.Json;
 using System.Threading.Tasks;
 using System.Threading.Tasks.Dataflow;
 using System.Windows;
@@ -15,8 +20,9 @@ using System.Windows.Media;
 using System.Windows.Media.Imaging;
 using System.Windows.Navigation;
 using System.Windows.Shapes;
-using System.IO;
-using MovieApp;
+using System.Text.Encodings.Web;
+using System.Text.Unicode;
+//using static System.Runtime.InteropServices.JavaScript.JSType;
 
 namespace MovieApp
 {
@@ -25,7 +31,7 @@ namespace MovieApp
     /// </summary>
     public partial class MainWindow : Window
     {
-        public static Program _program;
+        private readonly Program _program;
         public MainWindow()
         {
             InitializeComponent();
@@ -64,7 +70,7 @@ namespace MovieApp
         {
             try
             {
-                if (Constants.label_base.Content == "История пуста")
+                if (Constants.label_base.Content.ToString() == "История пуста")
                 {
                     label_container.Children.Clear();
                     Constants.label_base.Content = String.Empty;
@@ -86,6 +92,22 @@ namespace MovieApp
             catch (Exception ex)
             {
                 Program.MegaLog(ex.ToString(), true);
+            }
+        }
+
+        private void generate_button_Click(object sender, RoutedEventArgs e)
+        {
+            string jsonPayload = JsonSerializer.Serialize(File.ReadAllLines(Constants.path));
+            //string jsonPayload = JsonSerializer.Serialize(File.ReadAllLines(Constants.path), new JsonSerializerOptions { JavaScriptEncoder.UnsafeRelaxedJsonEscaping });
+            if (string.IsNullOrWhiteSpace(jsonPayload)) return;
+
+            using (QRCodeGenerator qrGenerator = new QRCodeGenerator())
+            using (QRCodeData qrCodeData = qrGenerator.CreateQrCode(jsonPayload, QRCodeGenerator.ECCLevel.Q))
+            {
+                XamlQRCode qrCode = new XamlQRCode(qrCodeData);
+                DrawingImage qrCodeAsXaml = qrCode.GetGraphic(20);
+
+                QRImage.Source = qrCodeAsXaml;
             }
         }
     }

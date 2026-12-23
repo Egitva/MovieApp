@@ -1,8 +1,13 @@
 {
   "version": 2,
-  "dgSpecHash": "LMyZfm68zHo=",
+  "dgSpecHash": "FmklWMT0P4M=",
   "success": true,
-  "projectFilePath": "C:\\Users\\Admin\\source\\repos\\MovieApp\\MovieApp\\MovieApp.csproj",
-  "expectedPackageFiles": [],
+  "projectFilePath": "C:\\Users\\Admin\\source\\repos\\MovieApp\\pk\\MovieApp\\MovieApp.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Admin\\.nuget\\packages\\microsoft.win32.systemevents\\8.0.0\\microsoft.win32.systemevents.8.0.0.nupkg.sha512",
+    "C:\\Users\\Admin\\.nuget\\packages\\qrcoder\\1.10.0\\qrcoder.1.10.0.nupkg.sha512",
+    "C:\\Users\\Admin\\.nuget\\packages\\qrcoder.xaml\\1.10.0\\qrcoder.xaml.1.10.0.nupkg.sha512",
+    "C:\\Users\\Admin\\.nuget\\packages\\system.drawing.common\\8.0.34\\system.drawing.common.8.0.34.nupkg.sha512"
+  ],
   "logs": []
 }

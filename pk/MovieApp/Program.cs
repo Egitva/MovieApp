@@ -21,7 +21,7 @@ namespace MovieApp
 {
     public class Program
     {
-        public static MainWindow _window;
+        public static MainWindow? _window;
         public Program(MainWindow window)
         {
             _window = window;
@@ -33,7 +33,7 @@ namespace MovieApp
             {
                 for (int i = 0; i < Constants.movies.GetLength(1); i++)
                 {
-                    if (String.Equals(Constants.movies[0, i], line))
+                    if (String.Equals(Constants.movies[0, i], line) && (_window != null))
                     {
                         Constants.lastResult = _window.showResult(i);
                         _window.label1.Content = Constants.lastResult;
@@ -44,7 +44,8 @@ namespace MovieApp
             catch
             {
                 Constants.lastResult = "Ввод не принят";
-                _window.label1.Content = Constants.lastResult;
+                if (_window != null)
+                    _window.label1.Content = Constants.lastResult;
             }
         }
 
@@ -52,20 +53,23 @@ namespace MovieApp
         {
             try
             {
-                var info = new FileInfo(Constants.path);
-                bool isEmpty = !info.Exists || info.Length == 0;
-                if (isEmpty)
+                if (_window != null)
                 {
-                    _window.label_container.Children.Add(Constants.label_base);
-                }
-                else
-                {
-                    for (int i = 0; i < Constants.lines.Length; i++)
+                    var info = new FileInfo(Constants.path);
+                    bool isEmpty = !info.Exists || info.Length == 0;
+                    if (isEmpty)
                     {
-                        _window.label_container.Height += 27;
-                        _window.label_container.Children.Add(new System.Windows.Controls.Label { Content = Constants.lines[i] });
+                        _window.label_container.Children.Add(Constants.label_base);
                     }
-                    Constants.label_base.Content = String.Empty;
+                    else
+                    {
+                        for (int i = 0; i < Constants.lines.Length; i++)
+                        {
+                            _window.label_container.Height += 27;
+                            _window.label_container.Children.Add(new System.Windows.Controls.Label { Content = Constants.lines[i] });
+                        }
+                        Constants.label_base.Content = String.Empty;
+                    }
                 }
             }
             catch (Exception ex)

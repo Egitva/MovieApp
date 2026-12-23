@@ -5,7 +5,7 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:local="clr-namespace:MovieApp"
         mc:Ignorable="d"
-        Title="MainWindow" Height="400" Width="460">
+        Title="MainWindow" Height="400" Width="580">
     <Grid>
         <Button Content="Рассчитать" HorizontalAlignment="Left" Margin="14,78,0,0" VerticalAlignment="Top" Height="41" Width="74" Click="Button_Click"/>
         <TextBox x:Name="textbox1" HorizontalAlignment="Left" Margin="14,42,0,0" TextWrapping="Wrap" Text="Премьера" VerticalAlignment="Top" Width="120"/>
@@ -19,6 +19,7 @@
         <Button x:Name="clear" Content="Очистить" HorizontalAlignment="Left" Margin="324,124,0,0" VerticalAlignment="Top" Height="26" Width="66" Click="clear_Click"/>
         <TextBox x:Name="text_sot" HorizontalAlignment="Left" Margin="290,42,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="120"/>
         <Label Content="Сотрудник" HorizontalAlignment="Left" Margin="288,16,0,0" VerticalAlignment="Top"/>
-
+        <Image x:Name="QRImage" HorizontalAlignment="Left" Height="141" Margin="431,10,0,0" VerticalAlignment="Top" Width="133"/>
+        <Button x:Name="generate_button" Content="QR Code" HorizontalAlignment="Left" Margin="324,78,0,0" VerticalAlignment="Top" Height="31" Width="66" Click="generate_button_Click"/>
     </Grid>
 </Window>
