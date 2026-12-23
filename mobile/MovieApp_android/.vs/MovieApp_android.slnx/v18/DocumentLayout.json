@@ -1,0 +1,114 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Admin\\source\\repos\\MovieApp_android\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C7D67443-0C29-56A1-01EB-1E87407AE7FD}|MovieApp_android\\MovieApp_android.csproj|c:\\users\\admin\\source\\repos\\movieapp_android\\movieapp_android\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C7D67443-0C29-56A1-01EB-1E87407AE7FD}|MovieApp_android\\MovieApp_android.csproj|solutionrelative:movieapp_android\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7D67443-0C29-56A1-01EB-1E87407AE7FD}|MovieApp_android\\MovieApp_android.csproj|c:\\users\\admin\\source\\repos\\movieapp_android\\movieapp_android\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C7D67443-0C29-56A1-01EB-1E87407AE7FD}|MovieApp_android\\MovieApp_android.csproj|solutionrelative:movieapp_android\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7D67443-0C29-56A1-01EB-1E87407AE7FD}|MovieApp_android\\MovieApp_android.csproj|c:\\users\\admin\\source\\repos\\movieapp_android\\movieapp_android\\constants.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C7D67443-0C29-56A1-01EB-1E87407AE7FD}|MovieApp_android\\MovieApp_android.csproj|solutionrelative:movieapp_android\\constants.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7D67443-0C29-56A1-01EB-1E87407AE7FD}|MovieApp_android\\MovieApp_android.csproj|c:\\users\\admin\\source\\repos\\movieapp_android\\movieapp_android\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C7D67443-0C29-56A1-01EB-1E87407AE7FD}|MovieApp_android\\MovieApp_android.csproj|solutionrelative:movieapp_android\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7D67443-0C29-56A1-01EB-1E87407AE7FD}|MovieApp_android\\MovieApp_android.csproj|c:\\users\\admin\\source\\repos\\movieapp_android\\movieapp_android\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{C7D67443-0C29-56A1-01EB-1E87407AE7FD}|MovieApp_android\\MovieApp_android.csproj|solutionrelative:movieapp_android\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b3b739dd-7955-3551-8c65-5ca6c6c99924}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\MovieApp_android\\MovieApp_android\\Program.cs",
+              "RelativeDocumentMoniker": "MovieApp_android\\Program.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\MovieApp_android\\MovieApp_android\\Program.cs",
+              "RelativeToolTip": "MovieApp_android\\Program.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAIwEkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T06:23:26.914Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Constants.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\MovieApp_android\\MovieApp_android\\Constants.cs",
+              "RelativeDocumentMoniker": "MovieApp_android\\Constants.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\MovieApp_android\\MovieApp_android\\Constants.cs",
+              "RelativeToolTip": "MovieApp_android\\Constants.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T06:18:22.525Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\MovieApp_android\\MovieApp_android\\MainPage.xaml.cs",
+              "RelativeDocumentMoniker": "MovieApp_android\\MainPage.xaml.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\MovieApp_android\\MovieApp_android\\MainPage.xaml.cs",
+              "RelativeToolTip": "MovieApp_android\\MainPage.xaml.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAIwC4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T06:16:34.034Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MainPage.xaml",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\MovieApp_android\\MovieApp_android\\MainPage.xaml",
+              "RelativeDocumentMoniker": "MovieApp_android\\MainPage.xaml",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\MovieApp_android\\MovieApp_android\\MainPage.xaml",
+              "RelativeToolTip": "MovieApp_android\\MainPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-22T06:13:55.893Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MauiProgram.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\MovieApp_android\\MovieApp_android\\MauiProgram.cs",
+              "RelativeDocumentMoniker": "MovieApp_android\\MauiProgram.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\MovieApp_android\\MovieApp_android\\MauiProgram.cs",
+              "RelativeToolTip": "MovieApp_android\\MauiProgram.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T06:11:31.609Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

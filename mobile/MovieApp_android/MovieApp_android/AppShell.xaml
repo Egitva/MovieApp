@@ -1,0 +1,11 @@
+<Shell
+    x:Class="MovieApp_android.AppShell"
+    xmlns:local="clr-namespace:MovieApp_android"
+    Title="MovieApp_android">
+
+    <ShellContent
+        Title="Home"
+        ContentTemplate="{DataTemplate local:MainPage}"
+        Route="MainPage" />
+
+</Shell>
