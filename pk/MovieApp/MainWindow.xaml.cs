@@ -35,6 +35,12 @@ namespace MovieApp
             _program = new Program(this);
             text_sot.Text = Environment.UserName;
             Program.readFile();
+            /*
+            var timer = new System.Timers.Timer(1000); // 1000 миллисекунд = 1 сек
+            timer.Elapsed += (sender, e) => Program.ForCode();
+            timer.AutoReset = true;
+            timer.Start();
+            */
         }
 
         public string showResult(int i)
@@ -99,23 +105,14 @@ namespace MovieApp
         {
             for (int i = 0; i < Constants.lines().Length; i++)
             {
-                //string jsonPayload = JsonSerializer.Serialize(File.ReadAllLines(Constants.path), Constants.options);
-                if (string.IsNullOrWhiteSpace(Constants.lines()[i])) return;
-
-                using (QRCodeGenerator qrGenerator = new QRCodeGenerator())
-                using (QRCodeData qrCodeData = qrGenerator.CreateQrCode(Constants.lines()[i], QRCodeGenerator.ECCLevel.Q))
-                {
-                    XamlQRCode qrCode = new XamlQRCode(qrCodeData);
-                    //DrawingImage qrCodeAsXaml = qrCode.GetGraphic(20);
-                    Constants.AddCode(qrCode);
-
-                    //QRImage.Source = qrCodeAsXaml;
-                }
+                Program.AddQR(Constants.lines()[i], Constants.lines()[i] + $";{i}");
             }
             if ((Constants.QRcodes != null) && (Constants.label_base.Content.ToString() != "История пуста"))
             {
-                QRImage.Source = Constants.QRcodes[0];
-                labelQR.Content = $"{Constants.curcode + 1} из {Constants.lines().Length}";
+                Program.AddQR(Constants.lines().Length.ToString());
+                QRImage.Source = Constants.QRcodes[Constants.lines().Length];
+                Constants.curcode = Constants.lines().Length;
+                labelQR.Content = "Начало";
                 if (labelQR.Visibility != Visibility.Visible)
                     Program.Visib();
             }
@@ -129,11 +126,6 @@ namespace MovieApp
         private void btn_forward_Click(object sender, RoutedEventArgs e)
         {
             Program.ForCode();
-        }
-
-        private void btn_back_Click(object sender, RoutedEventArgs e)
-        {
-            Program.BaCode();
         }
     }
 }

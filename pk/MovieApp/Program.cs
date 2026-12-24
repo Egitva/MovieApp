@@ -1,14 +1,17 @@
-using System.IO;
-using System.Windows.Controls;
+using QRCoder;
+using QRCoder.Xaml;
 using System;
 using System.Collections.Generic;
+using System.IO;
 using System.Linq;
 using System.Linq.Expressions;
 using System.Reflection.Emit;
 using System.Text;
 using System.Threading.Tasks;
 using System.Threading.Tasks.Dataflow;
+using System.Timers;
 using System.Windows;
+using System.Windows.Controls;
 using System.Windows.Data;
 using System.Windows.Documents;
 using System.Windows.Input;
@@ -16,6 +19,7 @@ using System.Windows.Media;
 using System.Windows.Media.Imaging;
 using System.Windows.Navigation;
 using System.Windows.Shapes;
+using System.Windows.Threading;
 
 namespace MovieApp
 {
@@ -51,21 +55,49 @@ namespace MovieApp
 
         public static void ForCode()
         {
-            if ((_window != null) && (Constants.QRcodes != null) && (Constants.curcode < Constants.lines().Length))
+            if ((_window != null) && (Constants.QRcodes != null))
             {
-                Constants.curcode += 1;
-                _window.QRImage.Source = Constants.QRcodes[Constants.curcode-1];
-                _window.labelQR.Content = $"{Constants.curcode} из {Constants.lines().Length}";
+                if (Constants.curcode < Constants.lines().Length)
+                {
+                    Constants.curcode += 1;
+                    _window.QRImage.Source = Constants.QRcodes[Constants.curcode];
+                    _window.labelQR.Content = Constants.curcode != Constants.lines().Length ? $"{Constants.curcode + 1} из {Constants.lines().Length}" : "Начало";
+                }
+                else
+                {
+                    Constants.curcode = 0;
+                    _window.QRImage.Source = Constants.QRcodes[Constants.curcode];
+                    _window.labelQR.Content = Constants.curcode != Constants.lines().Length ? $"{Constants.curcode + 1} из {Constants.lines().Length}" : "Начало";
+                }
             }
         }
 
-        public static void BaCode()
+        public static void AddQR(string arg)
         {
-            if ((_window != null) && (Constants.QRcodes != null) && (Constants.curcode > 1))
+            //string jsonPayload = JsonSerializer.Serialize(File.ReadAllLines(Constants.path), Constants.options);
+            if (string.IsNullOrWhiteSpace(arg)) return;
+
+            using (QRCodeGenerator qrGenerator = new QRCodeGenerator())
+            using (QRCodeData qrCodeData = qrGenerator.CreateQrCode(arg, QRCodeGenerator.ECCLevel.Q))
             {
-                Constants.curcode -= 1;
-                _window.QRImage.Source = Constants.QRcodes[Constants.curcode];
-                _window.labelQR.Content = $"{Constants.curcode} из {Constants.lines().Length}";
+                XamlQRCode qrCode = new XamlQRCode(qrCodeData);
+                Constants.QRcodes.Add(qrCode.GetGraphic(20));
+
+                //DrawingImage qrCodeAsXaml = qrCode.GetGraphic(20);
+                //Constants.AddCode(qrCode);
+                //QRImage.Source = qrCodeAsXaml;
+            }
+        }
+
+        public static void AddQR(string arg, string arg2)
+        {
+            if (string.IsNullOrWhiteSpace(arg)) return;
+
+            using (QRCodeGenerator qrGenerator = new QRCodeGenerator())
+            using (QRCodeData qrCodeData = qrGenerator.CreateQrCode(arg2, QRCodeGenerator.ECCLevel.Q))
+            {
+                XamlQRCode qrCode = new XamlQRCode(qrCodeData);
+                Constants.QRcodes.Add(qrCode.GetGraphic(20));
             }
         }
 
@@ -105,14 +137,12 @@ namespace MovieApp
                 if ((_window.labelQR.Visibility != Visibility.Visible))
                 {
                     _window.labelQR.Visibility = Visibility.Visible;
-                    _window.btn_back.Visibility = Visibility.Visible;
                     _window.btn_forward.Visibility = Visibility.Visible;
                     _window.QRImage.Visibility = Visibility.Visible;
                 }
                 else
                 {
                     _window.labelQR.Visibility = Visibility.Hidden;
-                    _window.btn_back.Visibility = Visibility.Hidden;
                     _window.btn_forward.Visibility = Visibility.Hidden;
                     _window.QRImage.Visibility = Visibility.Hidden;
                 }

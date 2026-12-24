@@ -10,7 +10,8 @@
         "runtime": {
           "lib/net8.0/Microsoft.Win32.SystemEvents.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.23.53103"
+            "fileVersion": "8.0.23.53103",
+            "localPath": "Microsoft.Win32.SystemEvents.dll"
           }
         },
         "runtimeTargets": {
@@ -18,7 +19,8 @@
             "rid": "win",
             "assetType": "runtime",
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.23.53103"
+            "fileVersion": "8.0.23.53103",
+            "localPath": "runtimes/win/lib/net8.0/Microsoft.Win32.SystemEvents.dll"
           }
         }
       },
@@ -29,7 +31,8 @@
         "runtime": {
           "lib/net8.0/QRCoder.dll": {
             "assemblyVersion": "1.10.0.0",
-            "fileVersion": "1.10.0.0"
+            "fileVersion": "1.10.0.0",
+            "localPath": "QRCoder.dll"
           }
         }
       },
@@ -40,7 +43,8 @@
         "runtime": {
           "lib/net6.0-windows7.0/QRCoder.Xaml.dll": {
             "assemblyVersion": "1.10.0.0",
-            "fileVersion": "1.10.0.0"
+            "fileVersion": "1.10.0.0",
+            "localPath": "QRCoder.Xaml.dll"
           }
         }
       },
@@ -51,7 +55,8 @@
         "runtime": {
           "lib/net8.0/System.Drawing.Common.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.3426.52208"
+            "fileVersion": "8.0.3426.52208",
+            "localPath": "System.Drawing.Common.dll"
           }
         }
       }

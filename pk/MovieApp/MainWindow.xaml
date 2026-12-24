@@ -21,8 +21,7 @@
         <Label Content="Сотрудник" HorizontalAlignment="Left" Margin="288,16,0,0" VerticalAlignment="Top"/>
         <Image x:Name="QRImage" Visibility="Hidden" HorizontalAlignment="Left" Height="141" Margin="431,10,0,0" VerticalAlignment="Top" Width="133"/>
         <Button x:Name="generate_button" Content="QR Code" HorizontalAlignment="Left" Margin="324,78,0,0" VerticalAlignment="Top" Height="31" Width="66" Click="generate_button_Click"/>
-        <Label x:Name="labelQR" Visibility="Hidden" Content="Label" HorizontalAlignment="Left" Margin="478,155,0,0" VerticalAlignment="Top"/>
-        <Button x:Name="btn_back" Visibility="Hidden" Content="Назад" HorizontalAlignment="Left" Margin="433,0,0,0" VerticalAlignment="Center" Height="25" Width="45" Click="btn_back_Click"/>
+        <Label x:Name="labelQR" Visibility="Hidden" Content="Label" HorizontalAlignment="Left" Margin="456,155,0,0" VerticalAlignment="Top"/>
         <Button x:Name="btn_forward" Visibility="Hidden" Content="Вперёд" HorizontalAlignment="Left" Margin="516,0,0,0" VerticalAlignment="Center" Height="25" Width="43" Click="btn_forward_Click"/>
     </Grid>
 </Window>

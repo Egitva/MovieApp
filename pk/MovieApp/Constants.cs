@@ -3,6 +3,7 @@ using System.IO;
 using System.Text.Encodings.Web;
 using System.Text.Json;
 using System.Windows.Media;
+using System.Windows.Threading;
 
 namespace MovieApp
 {
@@ -18,16 +19,19 @@ namespace MovieApp
             return File.ReadAllLines(path);
         }
         public static List<DrawingImage> QRcodes = new();
+        /*
         public static List<DrawingImage> AddCode(XamlQRCode qrCode) 
         {
             QRcodes.Add(qrCode.GetGraphic(20));
             return new List<DrawingImage>();
         }
+        */
         public static int curcode;
         public static JsonSerializerOptions options = new JsonSerializerOptions
         {
             Encoder = JavaScriptEncoder.UnsafeRelaxedJsonEscaping,
             WriteIndented = true
         };
+        public static DispatcherTimer? _timer;
     }
 }
