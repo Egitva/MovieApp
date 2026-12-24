@@ -1,4 +1,8 @@
+using QRCoder.Xaml;
 using System.IO;
+using System.Text.Encodings.Web;
+using System.Text.Json;
+using System.Windows.Media;
 
 namespace MovieApp
 {
@@ -9,6 +13,21 @@ namespace MovieApp
         public static string lastResult = "text";
         public static string path = System.IO.Path.Combine(AppContext.BaseDirectory, "history.txt");
         public static string Megapath = System.IO.Path.Combine(AppContext.BaseDirectory, "log.txt");
-        public static string[] lines = File.ReadAllLines(path);
+        public static string[] lines()
+        {
+            return File.ReadAllLines(path);
+        }
+        public static List<DrawingImage> QRcodes = new();
+        public static List<DrawingImage> AddCode(XamlQRCode qrCode) 
+        {
+            QRcodes.Add(qrCode.GetGraphic(20));
+            return new List<DrawingImage>();
+        }
+        public static int curcode;
+        public static JsonSerializerOptions options = new JsonSerializerOptions
+        {
+            Encoder = JavaScriptEncoder.UnsafeRelaxedJsonEscaping,
+            WriteIndented = true
+        };
     }
 }

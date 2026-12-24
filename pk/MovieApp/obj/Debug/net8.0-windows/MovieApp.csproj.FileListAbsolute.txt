@@ -27,7 +27,6 @@ C:\Users\Admin\source\repos\MovieApp\pk\MovieApp\bin\Debug\net8.0-windows\MovieA
 C:\Users\Admin\source\repos\MovieApp\pk\MovieApp\bin\Debug\net8.0-windows\MovieApp2.dll.config
 C:\Users\Admin\source\repos\MovieApp\pk\MovieApp\bin\Debug\net8.0-windows\MovieApp2.deps.json
 C:\Users\Admin\source\repos\MovieApp\pk\MovieApp\bin\Debug\net8.0-windows\MovieApp2.runtimeconfig.json
-C:\Users\Admin\source\repos\MovieApp\pk\MovieApp\bin\Debug\net8.0-windows\MovieApp2.runtimeconfig.dev.json
 C:\Users\Admin\source\repos\MovieApp\pk\MovieApp\bin\Debug\net8.0-windows\MovieApp2.dll
 C:\Users\Admin\source\repos\MovieApp\pk\MovieApp\bin\Debug\net8.0-windows\MovieApp2.pdb
 C:\Users\Admin\source\repos\MovieApp\pk\MovieApp\bin\Debug\net8.0-windows\QRCoder.dll

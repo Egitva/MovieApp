@@ -26,9 +26,6 @@ using System.Text.Unicode;
 
 namespace MovieApp
 {
-    /// <summary>
-    /// Логика взаимодействия для MainWindow.xaml
-    /// </summary>
     public partial class MainWindow : Window
     {
         private readonly Program _program;
@@ -61,8 +58,11 @@ namespace MovieApp
         {
             label_container.Children.Clear();
             Constants.label_base.Content = "История пуста";
+            Constants.QRcodes = new();
             label_container.Children.Add(Constants.label_base);
             File.WriteAllText(Constants.path, String.Empty);
+            if (labelQR.Visibility == Visibility.Visible)
+                Program.Visib();
             Program.MegaLog("Cleared history", false);
         }
 
@@ -95,20 +95,45 @@ namespace MovieApp
             }
         }
 
+        public void QRGen()
+        {
+            for (int i = 0; i < Constants.lines().Length; i++)
+            {
+                //string jsonPayload = JsonSerializer.Serialize(File.ReadAllLines(Constants.path), Constants.options);
+                if (string.IsNullOrWhiteSpace(Constants.lines()[i])) return;
+
+                using (QRCodeGenerator qrGenerator = new QRCodeGenerator())
+                using (QRCodeData qrCodeData = qrGenerator.CreateQrCode(Constants.lines()[i], QRCodeGenerator.ECCLevel.Q))
+                {
+                    XamlQRCode qrCode = new XamlQRCode(qrCodeData);
+                    //DrawingImage qrCodeAsXaml = qrCode.GetGraphic(20);
+                    Constants.AddCode(qrCode);
+
+                    //QRImage.Source = qrCodeAsXaml;
+                }
+            }
+            if ((Constants.QRcodes != null) && (Constants.label_base.Content.ToString() != "История пуста"))
+            {
+                QRImage.Source = Constants.QRcodes[0];
+                labelQR.Content = $"{Constants.curcode + 1} из {Constants.lines().Length}";
+                if (labelQR.Visibility != Visibility.Visible)
+                    Program.Visib();
+            }
+        }
+        
         private void generate_button_Click(object sender, RoutedEventArgs e)
         {
-            string jsonPayload = JsonSerializer.Serialize(File.ReadAllLines(Constants.path));
-            //string jsonPayload = JsonSerializer.Serialize(File.ReadAllLines(Constants.path), new JsonSerializerOptions { JavaScriptEncoder.UnsafeRelaxedJsonEscaping });
-            if (string.IsNullOrWhiteSpace(jsonPayload)) return;
+            QRGen();
+        }
 
-            using (QRCodeGenerator qrGenerator = new QRCodeGenerator())
-            using (QRCodeData qrCodeData = qrGenerator.CreateQrCode(jsonPayload, QRCodeGenerator.ECCLevel.Q))
-            {
-                XamlQRCode qrCode = new XamlQRCode(qrCodeData);
-                DrawingImage qrCodeAsXaml = qrCode.GetGraphic(20);
+        private void btn_forward_Click(object sender, RoutedEventArgs e)
+        {
+            Program.ForCode();
+        }
 
-                QRImage.Source = qrCodeAsXaml;
-            }
+        private void btn_back_Click(object sender, RoutedEventArgs e)
+        {
+            Program.BaCode();
         }
     }
 }

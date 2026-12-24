@@ -49,6 +49,26 @@ namespace MovieApp
             }
         }
 
+        public static void ForCode()
+        {
+            if ((_window != null) && (Constants.QRcodes != null) && (Constants.curcode < Constants.lines().Length))
+            {
+                Constants.curcode += 1;
+                _window.QRImage.Source = Constants.QRcodes[Constants.curcode-1];
+                _window.labelQR.Content = $"{Constants.curcode} из {Constants.lines().Length}";
+            }
+        }
+
+        public static void BaCode()
+        {
+            if ((_window != null) && (Constants.QRcodes != null) && (Constants.curcode > 1))
+            {
+                Constants.curcode -= 1;
+                _window.QRImage.Source = Constants.QRcodes[Constants.curcode];
+                _window.labelQR.Content = $"{Constants.curcode} из {Constants.lines().Length}";
+            }
+        }
+
         public static void readFile()
         {
             try
@@ -63,10 +83,10 @@ namespace MovieApp
                     }
                     else
                     {
-                        for (int i = 0; i < Constants.lines.Length; i++)
+                        for (int i = 0; i < Constants.lines().Length; i++)
                         {
                             _window.label_container.Height += 27;
-                            _window.label_container.Children.Add(new System.Windows.Controls.Label { Content = Constants.lines[i] });
+                            _window.label_container.Children.Add(new System.Windows.Controls.Label { Content = Constants.lines()[i] });
                         }
                         Constants.label_base.Content = String.Empty;
                     }
@@ -75,6 +95,27 @@ namespace MovieApp
             catch (Exception ex)
             {
                 Program.MegaLog(ex.ToString(), true);
+            }
+        }
+
+        public static void Visib()
+        {
+            if (_window != null)
+            {
+                if ((_window.labelQR.Visibility != Visibility.Visible))
+                {
+                    _window.labelQR.Visibility = Visibility.Visible;
+                    _window.btn_back.Visibility = Visibility.Visible;
+                    _window.btn_forward.Visibility = Visibility.Visible;
+                    _window.QRImage.Visibility = Visibility.Visible;
+                }
+                else
+                {
+                    _window.labelQR.Visibility = Visibility.Hidden;
+                    _window.btn_back.Visibility = Visibility.Hidden;
+                    _window.btn_forward.Visibility = Visibility.Hidden;
+                    _window.QRImage.Visibility = Visibility.Hidden;
+                }
             }
         }
 

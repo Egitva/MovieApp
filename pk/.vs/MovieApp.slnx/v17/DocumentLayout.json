@@ -1,0 +1,87 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Admin\\source\\repos\\MovieApp\\pk\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EF6F4683-BB6B-6A6D-92BD-241983BF57FA}|MovieApp\\MovieApp.csproj|c:\\users\\admin\\source\\repos\\movieapp\\pk\\movieapp\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF6F4683-BB6B-6A6D-92BD-241983BF57FA}|MovieApp\\MovieApp.csproj|solutionrelative:movieapp\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF6F4683-BB6B-6A6D-92BD-241983BF57FA}|MovieApp\\MovieApp.csproj|c:\\users\\admin\\source\\repos\\movieapp\\pk\\movieapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF6F4683-BB6B-6A6D-92BD-241983BF57FA}|MovieApp\\MovieApp.csproj|solutionrelative:movieapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF6F4683-BB6B-6A6D-92BD-241983BF57FA}|MovieApp\\MovieApp.csproj|c:\\users\\admin\\source\\repos\\movieapp\\pk\\movieapp\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{EF6F4683-BB6B-6A6D-92BD-241983BF57FA}|MovieApp\\MovieApp.csproj|solutionrelative:movieapp\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF6F4683-BB6B-6A6D-92BD-241983BF57FA}|MovieApp\\MovieApp.csproj|c:\\users\\admin\\source\\repos\\movieapp\\pk\\movieapp\\constants.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF6F4683-BB6B-6A6D-92BD-241983BF57FA}|MovieApp\\MovieApp.csproj|solutionrelative:movieapp\\constants.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\MovieApp\\pk\\MovieApp\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "MovieApp\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\MovieApp\\pk\\MovieApp\\MainWindow.xaml",
+              "RelativeToolTip": "MovieApp\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-24T05:25:18.69Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Constants.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\MovieApp\\pk\\MovieApp\\Constants.cs",
+              "RelativeDocumentMoniker": "MovieApp\\Constants.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\MovieApp\\pk\\MovieApp\\Constants.cs",
+              "RelativeToolTip": "MovieApp\\Constants.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-24T05:01:21.685Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\MovieApp\\pk\\MovieApp\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "MovieApp\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\MovieApp\\pk\\MovieApp\\MainWindow.xaml.cs",
+              "RelativeToolTip": "MovieApp\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEAAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-24T04:49:34.255Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\MovieApp\\pk\\MovieApp\\Program.cs",
+              "RelativeDocumentMoniker": "MovieApp\\Program.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\MovieApp\\pk\\MovieApp\\Program.cs",
+              "RelativeToolTip": "MovieApp\\Program.cs",
+              "ViewState": "AgIAAFsAAAAAAAAAAAAcwGgAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-24T04:49:30.483Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
