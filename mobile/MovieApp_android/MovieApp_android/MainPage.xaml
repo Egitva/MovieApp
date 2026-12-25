@@ -1,10 +1,10 @@
-﻿<?xml version="1.0" encoding="utf-8" ?>
+<?xml version="1.0" encoding="utf-8" ?>
 <ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
              xmlns:zxing="clr-namespace:ZXing.Net.Maui.Controls;assembly=ZXing.Net.Maui.Controls"
              x:Class="MovieApp_android.MainPage"
              Title="MovieApp">
-    <Grid Padding="10" RowDefinitions="Auto,Auto,Auto,Auto,*" ColumnDefinitions="Auto,Auto,*">
+    <Grid Padding="10" RowDefinitions="Auto,Auto,Auto,Auto,Auto,Auto,*,Auto" ColumnDefinitions="Auto,Auto,*">
         <Label x:Name="label_film"
                Text="Фильм"
                Grid.Row="0" Grid.Column="0"
@@ -43,6 +43,16 @@
                 Margin="0,10,0,0"
                 Clicked="Button_Click" />
 
+        <Button x:Name="btnAcceptFromPc"
+                Text="Принять с компьютера"
+                Grid.Row="2" Grid.Column="1"
+                Grid.ColumnSpan="2"
+                FontSize="11"
+                HeightRequest="41"
+                WidthRequest="200"
+                Margin="0,10,0,0"
+                Clicked="OnAcceptFromPcClicked" />
+
         <Label x:Name="label1"
                Text="Начисление проката: 0"
                Grid.Row="3" Grid.Column="0"
@@ -59,10 +69,39 @@
                 HorizontalOptions="End"
                 Clicked="clear_Click" />
 
+        <Label x:Name="statusLabel"
+               Grid.Row="4" Grid.Column="0"
+               Grid.ColumnSpan="3"
+               Text=""
+               FontSize="14"
+               HorizontalOptions="Center"
+               Margin="0,8,0,4" />
+
+        <!-- Камера (скрыта, пока не нажали кнопку) -->
+        <Grid x:Name="cameraContainer"
+              Grid.Row="5" Grid.Column="0"
+              Grid.ColumnSpan="3"
+              IsVisible="False"
+              HeightRequest="280"
+              Margin="0,0,0,8">
+            <zxing:CameraBarcodeReaderView
+                x:Name="cameraView"
+                IsDetecting="False"
+                BarcodesDetected="OnBarcodesDetected"
+                VerticalOptions="Fill"
+                HorizontalOptions="Fill" />
+            <Button Text="Закрыть камеру"
+                    VerticalOptions="End"
+                    HorizontalOptions="Center"
+                    Margin="0,0,0,8"
+                    FontSize="12"
+                    Clicked="OnCloseCameraClicked" />
+        </Grid>
+
         <ScrollView x:Name="scroll"
-                    Grid.Row="4" Grid.Column="0"
+                    Grid.Row="6" Grid.Column="0"
                     Grid.ColumnSpan="3"
-                    Margin="0,15,0,0">
+                    Margin="0,5,0,0">
             <VerticalStackLayout x:Name="label_container"
                                  Spacing="5" x:FieldModifier="public"/>
         </ScrollView>

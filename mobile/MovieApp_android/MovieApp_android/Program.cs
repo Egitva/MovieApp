@@ -2,12 +2,6 @@ using System.IO;
 using System;
 using System.Collections.Generic;
 using System.Linq;
-using System.Linq.Expressions;
-using System.Reflection.Emit;
-using System.Text;
-using System.Threading.Tasks;
-using System.Threading.Tasks.Dataflow;
-using System.Windows;
 
 namespace MovieApp_android
 {
@@ -57,7 +51,6 @@ namespace MovieApp_android
                     {
                         for (int i = 0; i < Constants.lines.Length; i++)
                         {
-                            //_window.label_container.Height += 27;
                             _window.label_container.Children.Add(new Microsoft.Maui.Controls.Label { Text = Constants.lines[i] });
                         }
                         Constants.label_base.Text = String.Empty;
@@ -67,6 +60,41 @@ namespace MovieApp_android
             catch (Exception ex)
             {
                 Program.MegaLog(ex.ToString(), true);
+            }
+        }
+
+        /// <summary>
+        /// Заменяет историю на телефоне данными, принятыми с ПК через QR.
+        /// </summary>
+        public static void ApplyHistory(string[] lines)
+        {
+            try
+            {
+                File.WriteAllLines(Constants.path, lines);
+                Constants.lines = lines;
+
+                if (_window == null) return;
+
+                _window.label_container.Children.Clear();
+                if (lines.Length == 0)
+                {
+                    Constants.label_base.Text = "История пуста";
+                    _window.label_container.Children.Add(Constants.label_base);
+                }
+                else
+                {
+                    Constants.label_base.Text = String.Empty;
+                    foreach (var line in lines)
+                    {
+                        _window.label_container.Children.Add(new Microsoft.Maui.Controls.Label { Text = line });
+                    }
+                }
+
+                MegaLog($"History replaced from PC, {lines.Length} lines", false);
+            }
+            catch (Exception ex)
+            {
+                MegaLog(ex.ToString(), true);
             }
         }
 

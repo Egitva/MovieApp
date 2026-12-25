@@ -1,5 +1,4 @@
 using System.IO;
-//using static Android.Icu.Text.IDNA;
 
 namespace MovieApp_android
 {

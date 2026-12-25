@@ -3,7 +3,7 @@
 ; Non-commercial use only.
 
 #define MyAppName "MovieApp"
-#define MyAppVersion "1"
+#define MyAppVersion "1.1"
 #define MyAppPublisher "My Company, Inc."
 #define MyAppURL "https://www.example.com/"
 #define MyAppExeName "MovieApp2.exe"
@@ -16,7 +16,7 @@
 [Setup]
 ; NOTE: The value of AppId uniquely identifies this application. Do not use the same AppId value in installers for other applications.
 ; (To generate a new GUID, click Tools | Generate GUID inside the IDE.)
-AppId={{FE85F2C3-FA89-460C-ADBF-A76C4DDDA8D5}
+AppId={{951CD2F4-B694-4DB5-8488-9348733C4D64}
 AppName={#MyAppName}
 AppVersion={#MyAppVersion}
 ;AppVerName={cm:NameAndVersion,{#EscapeConstArgument(MyAppName)},{#EscapeConstArgument(MyAppVersion)}}
@@ -38,27 +38,30 @@ DisableProgramGroupPage=yes
 ; Uncomment the following line to run in non administrative install mode (install for current user only).
 ;PrivilegesRequired=lowest
 PrivilegesRequiredOverridesAllowed=commandline
-OutputDir=C:\Users\Admin\source\repos\MovieApp\MovieApp\bin\Debug\net8.0-windows
-OutputBaseFilename=setup
+OutputDir=C:\Users\Admin\source\repos\MovieApp\pk\MovieApp\bin\Debug\net8.0-windows
+OutputBaseFilename=mysetup
 SolidCompression=yes
 WizardStyle=modern dynamic
 
 [Languages]
-Name: "russian"; MessagesFile: "compiler:Languages\Russian.isl"
+Name: "english"; MessagesFile: "compiler:Default.isl"
 
 [Tasks]
 Name: "desktopicon"; Description: "{cm:CreateDesktopIcon}"; GroupDescription: "{cm:AdditionalIcons}"; Flags: unchecked
 
 [Files]
-Source: "C:\Users\Admin\source\repos\MovieApp\MovieApp\bin\Debug\net8.0-windows\{#MyAppExeName}"; DestDir: "{app}"; Flags: ignoreversion
-Source: "C:\Users\Admin\source\repos\MovieApp\MovieApp\bin\Debug\net8.0-windows\history.txt"; DestDir: "{app}"; Flags: ignoreversion
-Source: "C:\Users\Admin\source\repos\MovieApp\MovieApp\bin\Debug\net8.0-windows\log.txt"; DestDir: "{app}"; Flags: ignoreversion
-Source: "C:\Users\Admin\source\repos\MovieApp\MovieApp\bin\Debug\net8.0-windows\MovieApp2.deps.json"; DestDir: "{app}"; Flags: ignoreversion
-Source: "C:\Users\Admin\source\repos\MovieApp\MovieApp\bin\Debug\net8.0-windows\MovieApp2.dll"; DestDir: "{app}"; Flags: ignoreversion
-Source: "C:\Users\Admin\source\repos\MovieApp\MovieApp\bin\Debug\net8.0-windows\MovieApp2.dll.config"; DestDir: "{app}"; Flags: ignoreversion
-Source: "C:\Users\Admin\source\repos\MovieApp\MovieApp\bin\Debug\net8.0-windows\MovieApp2.pdb"; DestDir: "{app}"; Flags: ignoreversion
-Source: "C:\Users\Admin\source\repos\MovieApp\MovieApp\bin\Debug\net8.0-windows\MovieApp2.runtimeconfig.dev.json"; DestDir: "{app}"; Flags: ignoreversion
-Source: "C:\Users\Admin\source\repos\MovieApp\MovieApp\bin\Debug\net8.0-windows\MovieApp2.runtimeconfig.json"; DestDir: "{app}"; Flags: ignoreversion
+Source: "C:\Users\Admin\source\repos\MovieApp\pk\MovieApp\bin\Debug\net8.0-windows\{#MyAppExeName}"; DestDir: "{app}"; Flags: ignoreversion
+Source: "C:\Users\Admin\source\repos\MovieApp\pk\MovieApp\bin\Debug\net8.0-windows\history.txt"; DestDir: "{app}"; Flags: ignoreversion
+Source: "C:\Users\Admin\source\repos\MovieApp\pk\MovieApp\bin\Debug\net8.0-windows\log.txt"; DestDir: "{app}"; Flags: ignoreversion
+Source: "C:\Users\Admin\source\repos\MovieApp\pk\MovieApp\bin\Debug\net8.0-windows\MovieApp2.deps.json"; DestDir: "{app}"; Flags: ignoreversion
+Source: "C:\Users\Admin\source\repos\MovieApp\pk\MovieApp\bin\Debug\net8.0-windows\MovieApp2.dll"; DestDir: "{app}"; Flags: ignoreversion
+Source: "C:\Users\Admin\source\repos\MovieApp\pk\MovieApp\bin\Debug\net8.0-windows\MovieApp2.dll.config"; DestDir: "{app}"; Flags: ignoreversion
+Source: "C:\Users\Admin\source\repos\MovieApp\pk\MovieApp\bin\Debug\net8.0-windows\MovieApp2.pdb"; DestDir: "{app}"; Flags: ignoreversion
+Source: "C:\Users\Admin\source\repos\MovieApp\pk\MovieApp\bin\Debug\net8.0-windows\MovieApp2.runtimeconfig.dev.json"; DestDir: "{app}"; Flags: ignoreversion
+Source: "C:\Users\Admin\source\repos\MovieApp\pk\MovieApp\bin\Debug\net8.0-windows\MovieApp2.runtimeconfig.json"; DestDir: "{app}"; Flags: ignoreversion
+Source: "C:\Users\Admin\source\repos\MovieApp\pk\MovieApp\bin\Debug\net8.0-windows\QRCoder.dll"; DestDir: "{app}"; Flags: ignoreversion
+Source: "C:\Users\Admin\source\repos\MovieApp\pk\MovieApp\bin\Debug\net8.0-windows\QRCoder.Xaml.dll"; DestDir: "{app}"; Flags: ignoreversion
+Source: "C:\Users\Admin\source\repos\MovieApp\pk\MovieApp\bin\Debug\net8.0-windows\System.Drawing.Common.dll"; DestDir: "{app}"; Flags: ignoreversion
 ; NOTE: Don't use "Flags: ignoreversion" on any shared system files.
 
 [Registry]
